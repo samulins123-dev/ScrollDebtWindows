@@ -1,0 +1,24 @@
+name: Build Windows EXE
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PyInstaller
+        run: pip install pyinstaller
+      - name: Build ScrollDebt.exe
+        run: pyinstaller --noconsole --onefile --name ScrollDebt --add-data "catalog.json;." scroll_debt.py
+      - name: Upload ScrollDebt.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: ScrollDebt-Windows
+          path: dist/ScrollDebt.exe
