@@ -1,0 +1,60 @@
+{
+  "apps": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "titles": ["youtube", "ютуб"],
+      "processes": []
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "titles": ["telegram"],
+      "processes": ["telegram.exe"]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "titles": ["instagram"],
+      "processes": []
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "titles": ["tiktok"],
+      "processes": []
+    },
+    {
+      "id": "vk",
+      "name": "ВКонтакте",
+      "titles": ["вконтакте", "vk.com", "vk video", "vk видео"],
+      "processes": []
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "titles": ["twitch"],
+      "processes": []
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "titles": ["reddit"],
+      "processes": []
+    },
+    {
+      "id": "x",
+      "name": "X (Twitter)",
+      "titles": [" / x", "twitter"],
+      "processes": []
+    }
+  ],
+  "activities": [
+    { "id": "pushup", "name": "Отжимания", "unit": "раз", "default_amount": 5, "timed": false },
+    { "id": "squat", "name": "Приседания", "unit": "раз", "default_amount": 10, "timed": false },
+    { "id": "plank", "name": "Планка", "unit": "сек", "default_amount": 30, "timed": true },
+    { "id": "abs", "name": "Пресс", "unit": "раз", "default_amount": 10, "timed": false },
+    { "id": "jumping", "name": "Прыжки", "unit": "раз", "default_amount": 15, "timed": false },
+    { "id": "pullup", "name": "Подтягивания", "unit": "раз", "default_amount": 3, "timed": false }
+  ]
+}
